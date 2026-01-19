@@ -1,0 +1,7 @@
+{
+  "name": "bKash Virtual Mirror",
+  "description": "AI-powered virtual fitting room with a traditional bKash touch.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
